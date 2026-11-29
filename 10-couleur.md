@@ -36,7 +36,7 @@ En voici 4 pour étudier les contrastes de textes:
 
 * **[Color Contrast Checker de WebAIM](https://webaim.org/resources/contrastchecker/)**  
 
-![](img/color-contrast-check.jpg)
+![Outil permettant de vérifier le contraste](img/color-contrast-check.jpg)
 
 C’est un outil de vérification de contraste de couleur. Très pratique est simple à comprendre, il affiche les valeurs de contrastes et les différences de tonalité. Cela nous permet ainsi de voir si ces dernières sont adéquates aux recommandations du WCAG. Il nous indique aussi la luminosité à avoir. 
 
