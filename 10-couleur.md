@@ -38,7 +38,7 @@ En voici 4 pour étudier les contrastes de textes:
 
 ![Outil permettant de vérifier le contraste](img/color-contrast-check.jpg)
 
-C’est un outil de vérification de contraste de couleur. Très pratique est simple à comprendre, il affiche les valeurs de contrastes et les différences de tonalité. Cela nous permet ainsi de voir si ces dernières sont adéquates aux recommandations du WCAG. Il nous indique aussi la luminosité à avoir. 
+C’est un outil de vérification de contraste de couleur. Très pratique et simple à comprendre, il affiche les valeurs de contrastes et les différences de tonalité. Cela nous permet ainsi de voir si ces dernières sont adéquates aux recommandations du WCAG. Il nous indique aussi la luminosité à avoir. 
 
 On peut également changer en temps réel les couleurs pour voir leur impact en direct, on gagne ainsi du temps en pouvant s’adapter rapidement. 
 
@@ -48,5 +48,7 @@ Extensions pour Figma:
 
 - [Use Contrast](https://www.figma.com/community/plugin/1149686177449921115/use-contrast)
 - [A11y - Color Contrast Checker](https://www.figma.com/community/plugin/733159460536249875/a11y-color-contrast-checker)
+
+Pour en savoir plus:
 
 - *[Contrastes de texte](http://openweb.eu.org/articles/accessibilite_contrastes_textes_sites)*, un article par  Nicolas Hoffmann, sur openweb.eu.org
