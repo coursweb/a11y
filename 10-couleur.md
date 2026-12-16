@@ -23,8 +23,7 @@ Pour obtenir le niveau le plus haut, AAA, la règle 1.4.6 indique :
 * Le texte (ou les images de texte informatif) de plus de 18 points (ou plus de 14 points en gras) devrait posséder un contraste de luminosité d’au moins **4,5 pour 1** avec son arrière-plan.
 
 
-Luminosité et différence de tonalité
-===
+## Luminosité et différence de tonalité
 
 Le calcul de contraste c’est une chose, et pour aller plus loin dans la perfection d’un site (ou autre) d’autres indicateurs sont intéressants tel que la luminosité et la différence de tonalité. Les formules pour les calculer sont très complexes. 
 

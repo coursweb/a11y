@@ -6,7 +6,7 @@ permalink: ressources.html
 
 ## Ressources
 
-### En français:
+### En français
 
 - [La checklist Qualité Web](https://checklists.opquast.com/fr/assurance-qualite-web/) de Opquast
 
@@ -16,7 +16,7 @@ permalink: ressources.html
 
 - [Convaincre les designers des bienfaits de l’accessibilité, oui, mais comment ?](https://marieguillaumet.com/convaincre-les-designers-des-bienfaits-de-l-accessibilite/) par Marie Guillaumet, juillet 2017
 
-### En anglais:
+### En anglais
 
 - [The A11Y Project Checklist](https://www.a11yproject.com/checklist/)
 
