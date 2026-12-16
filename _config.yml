@@ -2,7 +2,7 @@ remote_theme: coursweb/jk-theme
 title: Cours A11Y
 description: Module de cours sur l'accessibilité web.
 lang: fr-FR
-version: 1.31
+version: 1.32
 chapters:
  - title: Cours-web
    url: https://cours-web.ch/
